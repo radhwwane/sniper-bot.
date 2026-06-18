@@ -1,0 +1,6 @@
+ccxt
+requests
+numpy
+pandas
+pandas_ta
+scipy
